@@ -38,11 +38,11 @@ Follow me on [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=fla
 
 | Date | Article | Tags |
 |---|---|---|
+| 2026-11-26 | [What If We Use Agents To Write Docs About Your App’s UI?](https://thepipeandtheline.substack.com/p/what-if-we-use-agents-to-write-docs) | `ai` `data-engineering` |
 | 2026-11-19 | [What To Do When Your MCP Has Too Many Tools](https://thepipeandtheline.substack.com/p/what-to-do-your-mcp-has-too-many) | `ai` `tools` |
 | 2026-11-09 | [Evals for Agent Skills Using Only Your Claude Code Subscription](https://thepipeandtheline.substack.com/p/evals-for-your-skills-agents) | `ai` `tools` |
 | 2026-11-04 | [How to Know If Your Claude Code Skill Actually Works](https://thepipeandtheline.substack.com/p/evals-for-your-skills-claude-code) | `ai` `tools` |
 | 2026-10-28 | [What Decision Models Change for Data Engineers](https://thepipeandtheline.substack.com/p/what-decision-models-change-for-data-engineers) | `ai` `data-engineering` |
-| 2026-06-11 | [AI Observability For Data Engineers (a.k.a The AI Analytics Data Pipeline)](https://thepipeandtheline.substack.com/p/ai-observability-for-data-engineers) | `ai` `data-engineering` |
 
 [See all articles →](https://thepipeandtheline.substack.com)
 
